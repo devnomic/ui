@@ -1,0 +1,29 @@
+packages/react/src/message-scroller/use-message-scroller-controller.ts
+  s_6d1cc55e584cff::t_506a2c739446fd 485
+  s_6d1cc55e584cff::t_15e6032ee447db 16
+  s_6d1cc55e584cff::t_54c06490ab9920 483-484
+.changeset/gentle-anchors-stay-put.md
+  s_6d1cc55e584cff::t_6cdb18ab803cad 1-5
+packages/react/src/message-scroller/message-scroller.browser.test.tsx
+  s_6d1cc55e584cff::t_c3871b2e912308 314-322,328-337,339-341,343-357,359-372,378-387,389-398,400-404,406-407
+  s_6d1cc55e584cff::t_282377400c60a5 323-327,338,342,358,373-377,388,399,405
+packages/react/src/message-scroller/geometry.ts
+  s_6d1cc55e584cff::t_c043545e0e126f 143-153
+  s_6d1cc55e584cff::t_cb69932707150b 398
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "7dcbb3b528ed0dd36b7c028382c60d14fa66baf5",
+  "prompts": {},
+  "sessions": {
+    "s_6d1cc55e584cff": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "3703680f-31a9-4427-a69d-172b981dc8ad",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Erick Hartanto <devnomic@outlook.com>"
+    }
+  }
+}

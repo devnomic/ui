@@ -1,0 +1,27 @@
+packages/react/src/message-scroller/use-message-scroller-controller.ts
+  s_c35b68240705a3::t_9a325f3b176343 14,242,513-532,645-646,649-654,656
+packages/react/src/message-scroller/types.ts
+  s_c35b68240705a3::t_9a325f3b176343 24-28,214
+packages/react/src/message-scroller/message-scroller.test.tsx
+  s_c35b68240705a3::t_2bf5f6c627d964 635,647
+  s_c35b68240705a3::t_1c9f0d08fea225 558-634,636-646,648-650
+packages/react/src/message-scroller/use-message-scroller-commands.ts
+  s_c35b68240705a3::t_320c435417b775 222-229
+  s_c35b68240705a3::t_9a325f3b176343 9-13,183,186,214-221,230-235,274,278-298,367
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "e90b2cab5498815b0e064c6b0a33896fab7450d6",
+  "prompts": {},
+  "sessions": {
+    "s_c35b68240705a3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "88dbb89e-a852-476b-befb-bb89da77c22d",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Erick Hartanto <devnomic@outlook.com>"
+    }
+  }
+}

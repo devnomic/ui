@@ -1,0 +1,22 @@
+.changeset/message-scroller-resize-observer-loop.md
+  s_d3937d590b4e5d::t_0b1d2bb7dc9aae 1-5
+packages/react/src/message-scroller/components.tsx
+  s_d3937d590b4e5d::t_0ad61881fead41 186-194,198-201
+  s_d3937d590b4e5d::t_aabe2584f9933a 275-283,287-290
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "7ae9bdad6289a8f87a3380a45fbffdfd4c512ddf",
+  "prompts": {},
+  "sessions": {
+    "s_d3937d590b4e5d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bce61b2a-82ae-4ba0-afb3-36c7dc04e009",
+        "model": "claude-fable-5"
+      },
+      "human_author": "Erick Hartanto <devnomic@outlook.com>"
+    }
+  }
+}
